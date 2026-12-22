@@ -150,9 +150,9 @@ A full-stack CRUD application for managing student information.
   <img src="https://streak-stats.demolab.com?user=Pottaprashanth&theme=tokyonight" alt="GitHub Streak"/>
 </p>
 
-## 📈 Contribution Activity
+## 📈 GitHub Contributions
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Pottaprashanth&theme=tokyo-night)](https://github.com/Pottaprashanth)
+![Contribution Chart](https://ghchart.rshah.org/39d353/Pottaprashanth)
 
 ## 🤝 Connect With Me
 
