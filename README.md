@@ -109,7 +109,7 @@ A full-stack application to organize and track job applications.
 
 **Tech Stack:** Spring Boot, React, MySQL, JPA
 
-[Live Demo](https://job-application-frontend-bqdi.onrender.com)
+[View Repository](https://github.com/Pottaprashanth/Job-Application-Tracker)
 
 ---
 
