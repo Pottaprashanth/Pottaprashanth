@@ -1,0 +1,9 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="440" height="245"
+         viewBox="0 0 440 245">
+      <rect width="100%" height="100%"
+            rx="12" fill="#1a1b27"/>
+      <text x="25" y="35" fill="#7aa2f7" font-size="22" font-family="Arial">GitHub Statistics</text><text x="25" y="70" fill="#c0caf5" font-size="15" font-family="Arial">Total Stars</text><text x="350" y="70" fill="#7dcfff" font-size="16" font-family="Arial">0</text><text x="25" y="97" fill="#c0caf5" font-size="15" font-family="Arial">Public Repositories</text><text x="350" y="97" fill="#7dcfff" font-size="16" font-family="Arial">18</text><text x="25" y="124" fill="#c0caf5" font-size="15" font-family="Arial">Followers</text><text x="350" y="124" fill="#7dcfff" font-size="16" font-family="Arial">1</text><text x="25" y="151" fill="#c0caf5" font-size="15" font-family="Arial">Commits (past year)</text><text x="350" y="151" fill="#7dcfff" font-size="16" font-family="Arial">142</text><text x="25" y="178" fill="#c0caf5" font-size="15" font-family="Arial">Pull Requests (past year)</text><text x="350" y="178" fill="#7dcfff" font-size="16" font-family="Arial">0</text><text x="25" y="205" fill="#c0caf5" font-size="15" font-family="Arial">Issues (past year)</text><text x="350" y="205" fill="#7dcfff" font-size="16" font-family="Arial">0</text>
+    </svg>
+    
