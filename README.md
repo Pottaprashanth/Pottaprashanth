@@ -9,6 +9,8 @@ Java Full Stack Developer | B.Tech CSE Graduate | Open to Work
   <img src="https://komarev.com/ghpvc/?username=Pottaprashanth&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 </p>
 
+---
+
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech in Computer Science and Engineering (2025)
@@ -19,6 +21,8 @@ Java Full Stack Developer | B.Tech CSE Graduate | Open to Work
 - 🚀 Interested in building scalable web applications
 - 📍 Hyderabad, Telangana, India
 - 💼 Open to Java Developer and Software Developer opportunities
+
+---
 
 ## 🛠️ Technical Skills
 
@@ -58,6 +62,8 @@ Java Full Stack Developer | B.Tech CSE Graduate | Open to Work
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
 
+---
+
 ## 🚀 Featured Projects
 
 ### 📦 Stockify - AI Inventory Management System
@@ -65,6 +71,7 @@ Java Full Stack Developer | B.Tech CSE Graduate | Open to Work
 An intelligent inventory management application designed to manage products, suppliers, sales and stock operations.
 
 **Key Features:**
+
 - JWT authentication and role-based authorization
 - Product and supplier management
 - Stock-in and stock-out operations
@@ -75,7 +82,7 @@ An intelligent inventory management application designed to manage products, sup
 
 **Tech Stack:** Java, Spring Boot, Spring Security, JWT, Hibernate, MySQL, React, Ollama
 
-[View Repository](https://github.com/Pottaprashanth/Ai-inventory)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pottaprashanth/Ai-inventory)
 
 ---
 
@@ -84,6 +91,7 @@ An intelligent inventory management application designed to manage products, sup
 A Java-based web application for online auctions and bidding.
 
 **Key Features:**
+
 - User registration and authentication
 - Auction and category management
 - Online bidding
@@ -93,7 +101,7 @@ A Java-based web application for online auctions and bidding.
 
 **Tech Stack:** Java, Servlets, JSP, JDBC, MySQL, HTML, CSS, Bootstrap, Apache Tomcat
 
-[View Repository](https://github.com/Pottaprashanth/BidSphere)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pottaprashanth/BidSphere)
 
 ---
 
@@ -102,14 +110,15 @@ A Java-based web application for online auctions and bidding.
 A full-stack application to organize and track job applications.
 
 **Key Features:**
+
 - Create, update and delete applications
 - Track application status
 - Filter by company, job role and date
 - REST API integration
 
-**Tech Stack:** Spring Boot, React, MySQL, JPA
+**Tech Stack:** Java, Spring Boot, React, MySQL, JPA
 
-[View Repository](https://github.com/Pottaprashanth/Job-Application-Tracker)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pottaprashanth/Job-Application-Tracker)
 
 ---
 
@@ -118,12 +127,17 @@ A full-stack application to organize and track job applications.
 A full-stack CRUD application for managing student information.
 
 **Key Features:**
+
 - Student registration
 - View student records
 - Update and delete student details
 - RESTful API integration
 
 **Tech Stack:** Java, Spring Boot, Hibernate, MySQL, React
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pottaprashanth/student-portal)
+
+---
 
 ## 📚 Currently Learning
 
@@ -134,36 +148,51 @@ A full-stack CRUD application for managing student information.
 - JUnit and Mockito
 - Data Structures and Algorithms
 
+---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pottaprashanth&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+  <img src="./assets/github-stats.svg" width="48%" alt="GitHub Statistics"/>
+  <img src="./assets/top-languages.svg" width="48%" alt="Top Languages"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pottaprashanth&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
+---
 
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Pottaprashanth&theme=tokyonight" alt="GitHub Streak"/>
+  <img src="./assets/streak.svg" width="75%" alt="GitHub Streak"/>
 </p>
+
+---
 
 ## 📈 GitHub Contribution Calendar
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/39d353/Pottaprashanth" alt="GitHub Contributions" width="100%"/>
+  <img src="./assets/contributions.svg" width="100%" alt="GitHub Contributions"/>
 </p>
+
+<p align="center">
+  <sub>Statistics automatically updated every 6 hours using GitHub Actions.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Pottaprashanth/Pottaprashanth/actions/workflows/profile-stats.yml">
+    <img src="https://github.com/Pottaprashanth/Pottaprashanth/actions/workflows/profile-stats.yml/badge.svg" alt="GitHub Profile Stats Workflow"/>
+  </a>
+</p>
+
+---
 
 ## 🤝 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/prashanth-p-5779441b9">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Pottaprashanth">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
@@ -176,4 +205,3 @@ A full-stack CRUD application for managing student information.
 <p align="center">
   ⭐ Open to Java Developer and Software Engineering opportunities.
 </p>
-
